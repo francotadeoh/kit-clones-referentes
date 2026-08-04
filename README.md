@@ -23,11 +23,37 @@ Cada clon fue construido destilando libros, transcripciones y entrevistas del re
 
 ## Instalación
 
+### Desde la app de Claude (sin terminal)
+
+Este repo es un marketplace de plugins, así que se instala pegando su nombre y sin descargar ningún archivo:
+
+1. Abrí Claude y andá a **Personalizar → Habilidades**.
+2. En **Plugins personales**, tocá **+**.
+3. Pegá `francotadeoh/kit-clones-referentes` y dale a **Sync**.
+4. Elegí el clon que quieras y tocá **Install**.
+
+Cada clon es un plugin aparte, así que podés instalar solo el que necesitás (por ejemplo `clon-mcdonalds`) en vez de los siete. Si los querés todos juntos, instalá `kit-completo`.
+
+### Desde Claude Code
+
+```bash
+/plugin marketplace add francotadeoh/kit-clones-referentes
+/plugin install clon-mcdonalds@kit-clones-referentes
+```
+
+O, si preferís los skills sueltos en tu carpeta local en vez de plugins:
+
 ```bash
 npx skills add francotadeoh/kit-clones-referentes
 ```
 
 Instala los siete skills en tu carpeta de skills local. También podés copiar solo la carpeta de uno puntual (`skills/clon-hormozi/`, `skills/youtube-scout/`, etc.) si no querés todo el set.
+
+### Probar uno sin instalar nada
+
+Si solo querés ver qué hace, pegale esto a Claude y listo:
+
+> Leé https://raw.githubusercontent.com/francotadeoh/kit-clones-referentes/main/skills/clon-mcdonalds/SKILL.md y trabajá con ese sistema.
 
 ## Cómo se activan
 
