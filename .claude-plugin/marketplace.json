@@ -11,57 +11,80 @@
     {
       "name": "clon-mcdonalds",
       "source": "./",
-      "skills": ["./skills/clon-mcdonalds"],
+      "skills": [
+        "./skills/clon-mcdonalds"
+      ],
       "strict": false,
       "description": "El sistema operativo de McDonald's, más E-Myth y McDonaldización: documentar procesos, delegar sin perder calidad y dejar de ser el cuello de botella de tu propio negocio."
     },
     {
       "name": "clon-hormozi",
       "source": "./",
-      "skills": ["./skills/clon-hormozi"],
+      "skills": [
+        "./skills/clon-hormozi"
+      ],
       "strict": false,
       "description": "Alex Hormozi ($100M Offers, Leads, Money Models): armar o auditar una oferta, decidir precio y garantía, y si la economía del negocio da para escalar."
     },
     {
       "name": "clon-wes-bush",
       "source": "./",
-      "skills": ["./skills/clon-wes-bush"],
+      "skills": [
+        "./skills/clon-wes-bush"
+      ],
       "strict": false,
       "description": "Wes Bush (Product-Led Growth): que el negocio venda sin que vos vendas. Free trial o freemium, onboarding, activación, churn y PQLs."
     },
     {
       "name": "clon-eloisa-wolf",
       "source": "./",
-      "skills": ["./skills/clon-eloisa-wolf"],
+      "skills": [
+        "./skills/clon-eloisa-wolf"
+      ],
       "strict": false,
       "description": "Eloisa Wolf (ex Google/YouTube): YouTube como máquina de ventas B2B. Nicho, avatar, autoridad y embudo orgánico high-ticket."
     },
     {
       "name": "clon-paddy-galloway",
       "source": "./",
-      "skills": ["./skills/clon-paddy-galloway"],
+      "skills": [
+        "./skills/clon-paddy-galloway"
+      ],
       "strict": false,
       "description": "Paddy Galloway (MrBeast, Mark Rober, MKBHD): estrategia de YouTube orientada a crecimiento. CTR, retención, packaging y auditoría de canal."
     },
     {
       "name": "mesa-youtube",
       "source": "./",
-      "skills": ["./skills/mesa-youtube"],
+      "skills": [
+        "./skills/mesa-youtube"
+      ],
       "strict": false,
       "description": "Sienta a Paddy Galloway y a Eloisa Wolf a debatir el mismo caso de YouTube, y sintetiza las dos miradas en una decisión."
     },
     {
       "name": "youtube-scout",
       "source": "./",
-      "skills": ["./skills/youtube-scout"],
+      "skills": [
+        "./skills/youtube-scout"
+      ],
       "strict": false,
       "description": "Trae títulos, vistas, fechas, thumbnails y transcripciones reales de cualquier canal de YouTube, local con yt-dlp y sin API keys. Le da datos de verdad a los clones de YouTube."
+    },
+    {
+      "name": "clon-ralston",
+      "source": "./",
+      "skills": [
+        "./skills/clon-ralston"
+      ],
+      "strict": false,
+      "description": "Caleb Ralston (Team Gary Vee, 400K+ en un año): posicionamiento de marca personal, creencia contraria, worldbuilding y cómo armar tu equipo de contenido."
     },
     {
       "name": "kit-completo",
       "source": "./",
       "strict": false,
-      "description": "Los siete de una: los cinco clones, la mesa de YouTube y la herramienta de datos. Instalá este si querés todo junto en vez de elegir de a uno."
+      "description": "Los ocho de una: los seis clones, la mesa de YouTube y la herramienta de datos. Instalá este si querés todo junto en vez de elegir de a uno."
     }
   ]
 }

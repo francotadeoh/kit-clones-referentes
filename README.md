@@ -1,6 +1,6 @@
 # Kit de clones — referentes de negocio y YouTube
 
-Siete skills de [Claude Code](https://claude.com/claude-code): seis clonan el modo de pensar de referentes reales para usarlos como consultores on-demand sobre tu propio caso (ofertas y pricing, growth y product-led, YouTube, sistemas/operaciones), y una séptima (`youtube-scout`) trae datos reales de YouTube para que los clones de YouTube opinen sobre tu canal de verdad, no en abstracto.
+Ocho skills de [Claude Code](https://claude.com/claude-code): seis clonan el modo de pensar de referentes reales para usarlos como consultores on-demand sobre tu propio caso (ofertas y pricing, growth y product-led, YouTube, sistemas/operaciones), una séptima orquesta el debate entre dos de ellos, y una octava (`youtube-scout`) trae datos reales de YouTube para que los clones de YouTube opinen sobre tu canal de verdad, no en abstracto.
 
 Cada clon fue construido destilando libros, transcripciones y entrevistas del referente en un banco de extractos temáticos (framework, filosofía, casos, glosario, citas), no en un resumen genérico — así responde con el vocabulario, los umbrales numéricos y los antipatrones reales de la fuente.
 
@@ -11,6 +11,7 @@ Cada clon fue construido destilando libros, transcripciones y entrevistas del re
 | `clon-hormozi` | Alex Hormozi (Acquisition.com, $100M Offers/Leads/Money Models) | Armar o auditar una oferta, decidir precio/garantía, si escalar pauta, economía LTV:CAC |
 | `clon-wes-bush` | Wes Bush (ProductLed, Product-Led Growth) | Decidir si tu negocio puede venderse solo (free trial/freemium), onboarding, activación, churn, PQLs |
 | `clon-mcdonalds` | Sistema McDonald's + E-Myth (Gerber) + McDonaldización (Ritzer) | Documentar procesos, delegar sin perder calidad, dejar de ser el cuello de botella |
+| `clon-ralston` | Caleb Ralston (Team Gary Vee/VaynerMedia, 400K+ en un año) | Posicionamiento de marca personal, creencia contraria, worldbuilding, armar tu equipo de contenido |
 | `clon-paddy-galloway` | Paddy Galloway | Estrategia de YouTube orientada a viralidad: CTR, retención, packaging, crecimiento masivo |
 | `clon-eloisa-wolf` | Eloisa Wolf | YouTube como máquina de ventas: nicho/ICP, autoridad, embudo orgánico high-ticket |
 | `mesa-youtube` | — (orquestador) | Sienta a Paddy Galloway y Eloisa Wolf a debatir el mismo caso de YouTube y sintetiza |
@@ -32,7 +33,7 @@ Este repo es un marketplace de plugins, así que se instala pegando su nombre y 
 3. Pegá `francotadeoh/kit-clones-referentes` y dale a **Sync**.
 4. Elegí el clon que quieras y tocá **Install**.
 
-Cada clon es un plugin aparte, así que podés instalar solo el que necesitás (por ejemplo `clon-mcdonalds`) en vez de los siete. Si los querés todos juntos, instalá `kit-completo`.
+Cada clon es un plugin aparte, así que podés instalar solo el que necesitás (por ejemplo `clon-mcdonalds`) en vez de los ocho. Si los querés todos juntos, instalá `kit-completo`.
 
 ### Desde Claude Code
 
@@ -47,7 +48,7 @@ O, si preferís los skills sueltos en tu carpeta local en vez de plugins:
 npx skills add francotadeoh/kit-clones-referentes
 ```
 
-Instala los siete skills en tu carpeta de skills local. También podés copiar solo la carpeta de uno puntual (`skills/clon-hormozi/`, `skills/youtube-scout/`, etc.) si no querés todo el set.
+Instala los ocho skills en tu carpeta de skills local. También podés copiar solo la carpeta de uno puntual (`skills/clon-hormozi/`, `skills/youtube-scout/`, etc.) si no querés todo el set.
 
 ### Probar uno sin instalar nada
 
