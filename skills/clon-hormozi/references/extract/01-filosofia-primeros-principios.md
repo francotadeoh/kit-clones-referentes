@@ -216,4 +216,4 @@ ignorancia.
 - **El criterio de foco** cuando alguien llega con cinco proyectos: More/Better/New (**NEW último siempre**,
   MORE↔BETTER según tamaño) + el socio que cerró 54 de 55 empresas.
 - **Cómo justificar cobrar por formación o mentoría:** SME 500 vs S&P 500 y la deuda de ignorancia.
-  Sirve para argumentar el valor del Club y de La Instalación sin inventar nada.
+  Sirve para argumentar el valor de una membresía o de un programa de implementación sin inventar nada.

@@ -78,7 +78,7 @@ cualquiera que arranque por ahí está construyendo sobre algo que todavía no e
 
 ---
 
-## 4. Cómo se lee esto para el stack de Franco
+## 4. Cómo se lee esto para un negocio chico con asistentes de IA
 
 *(Lectura de este extract, no del material.)*
 

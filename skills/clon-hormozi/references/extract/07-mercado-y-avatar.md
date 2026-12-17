@@ -42,7 +42,7 @@ cliente) · **Profession** (un rol o trabajo técnico específico).
 
 ### D · BANT para calificar prospectos
 **B**udget · **A**uthority (quién decide) · **N**eed (dolor) · **T**iming (urgencia). Metodología de IBM que
-él adopta. → `33`
+él adopta. → `17`
 
 ### E · Las 4 dimensiones para auditar clientes existentes (VAM)
 **Demographics** (edad, género, profesión, ubicación, facturación) · **Psychographics** (creencias, valores,
@@ -69,10 +69,10 @@ consumo, retención).
 5. **Generalistas** ("anyone with a pulse and a credit card"). Varios tipos de cliente = varias promesas,
    varios guiones de venta y entrega personalizada → mata el margen bruto y paraliza la escala.
 
-> ⚠️ **Tensión con el ICP de Franco — declarada, no resuelta.** El punto 4 apunta directo a "PyME chica de
+> ⚠️ **Tensión con el negocio chico de LATAM — declarada, no resuelta.** El punto 4 apunta directo a "PyME chica de
 > LATAM". Hormozi **evita** vender servicios high-touch a micro-empresarios. Su solución propuesta es
 > **subir de mercado (*niche up*)** hacia clientes consolidados que puedan financiar el servicio. Esto se
-> trabaja en la capa 7 (`32`, `33`) y en el demo F4 — **no se puede pasar por alto ni citar como si Hormozi
+> traduce al caso del usuario en el momento — **no se puede pasar por alto ni citar como si Hormozi
 > respaldara lo contrario.**
 
 ---
@@ -194,13 +194,13 @@ can pay you what you're worth."
   4 indicadores del mercado. Y el corolario: si el mercado es normal o creciente y no ganás plata,
   **el problema nunca es el mercado**.
 - **El árbol de decisión mercado vs. oferta**, con los únicos 3 casos que justifican pivotar — y el
-  *niche slap* como freno explícito al pivoteo impulsivo, que es el error más común del ICP de Franco.
+  *niche slap* como freno explícito al pivoteo impulsivo, que es el error más común del dueño de un negocio chico.
 - **La tabla del 1× al 100×** (Time Management, y las enfermeras de turno noche a USD 1.997): el argumento
   más contundente para angostar. Mismo producto, 100 veces el precio.
 - **Las reglas por tamaño:** debajo de USD 1 M → un canal, un avatar, un producto. Debajo de USD 10 M →
   angostar siempre. Es un criterio duro contra la dispersión.
 - **El molde de avatar calificable con umbrales verificables** (el de Gym Launch), que se puede copiar para
-  definir a quién entra al Club, a La Instalación o a una mentoría — y a quién se rechaza.
+  definir a quién entra a una membresía, a un programa o a una mentoría — y a quién se rechaza.
 - **El método del 20% superior** para definir el avatar de un negocio **que ya está andando**: mirar quién
   paga más y se queda más, sacar 3-5 calificadores comunes, y reorientar todo ahí.
 - **Una tensión que el clon tiene que declarar, no esconder:** Hormozi **evita** vender servicios de alto

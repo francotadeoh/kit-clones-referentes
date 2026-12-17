@@ -13,7 +13,7 @@ aparece en contenidos sin relación. **No hay atribución pasaje → libro**, ig
 Este archivo **no introduce ningún umbral nuevo** y marca explícitamente el único número que el raw enuncia
 sin evidencia (§5, fila 4).
 
-**Convención de marcas** (la misma de `32`):
+**Convención de marcas**:
 **[MATERIAL]** = está en el material, con cita o con pasaje.
 **[INFERENCIA DEL RAW]** = lo construyó la respuesta del notebook razonando desde los principios, **sin cita
 detrás**. No se cita como si fuera Hormozi.
@@ -48,7 +48,7 @@ trae; las remisiones marcan dónde vive el desarrollo completo.
 | 9 | **Ser ingenioso en vez de claro** | el copy que exige esfuerzo mental se ignora en el acto; la claridad a **nivel de lectura de 3.er grado** gana cualquier test A/B contra el juego de palabras | escribir para que se entienda de una pasada (→ `11`, `14`) | "Clear beats clever in all things" |
 | 10 | **Cambiar procesos porque vos te aburriste** | el fundador se cansa de su mensaje **meses antes de que el mercado lo haya registrado**; cambiar lo que funciona paga el costo del cambio | exigir **≥20% de mejora neta solo para empatar** antes de tocar un proceso que anda (→ `27` #13) | "Better comes from boring" · "You will get tired of your business before your customers" |
 | 11 | **Dar feedback vago o juzgar intenciones y emociones** | "sé más carismático" o "mejorá la actitud" no cambia conducta: solo se gestionan **acciones físicas observables y medibles** | instrucciones de boca y cuerpo, verificables (→ `20`) | "what to do with either your mouth or your body" · "they are not giving you clear directions" |
-| 12 | **Aceptar a cualquiera con pulso y tarjeta** | el cliente equivocado destruye margen bruto, agota al equipo de entrega y produce churn más boca a boca negativo | filtro de entrada escrito, con lista de a quién se rechaza (→ `07` §2, `32` §1) | "They accepted anyone with a pulse and a credit card" |
+| 12 | **Aceptar a cualquiera con pulso y tarjeta** | el cliente equivocado destruye margen bruto, agota al equipo de entrega y produce churn más boca a boca negativo | filtro de entrada escrito, con lista de a quién se rechaza (→ `07` §2) | "They accepted anyone with a pulse and a credit card" |
 
 **Lectura transversal.** Cinco de los doce —2, 3, 4, 5 y 12— se resuelven **subiendo el valor o filtrando la
 entrada**, no apretando la conversión; los otros siete son de foco, gestión y conducta del fundador.
@@ -136,8 +136,8 @@ vehículo, no como "acá mi framework no llega".
 | Límite visible | Cómo se deduce | Estado de la evidencia |
 |---|---|---|
 | **Negocios con costos duros altos** (techado, construcción pesada, manufactura de margen ajustado) | las **garantías de devolución** y las **ofertas de atracción gratuitas** destruyen la empresa cuando cada unidad entregada tiene costo duro real. Es el piso de **margen bruto ≥80%** (→ `00` §1, `06`, `09`) leído hacia atrás | ⚠ **[INFERENCIA DEL RAW]** — el raw da pasajes pero **ninguna cita**. Se usa como criterio, **no** como frase de Hormozi |
-| **Educación, formación y marca personal: caja sí, venta de la empresa no** | genera caja rápida (**USD 1-3 M/año** ⚠ moneda reconstruida, §7) pero no se vende a múltiplos altos por **triple keyman risk** —el fundador atrae a los clientes, lidera el equipo y entrega el producto— más **retención casi nula**: *"you graduate them"* (→ `23`, `24`) | ⚠ pasajes sin cita. **Y describe exactamente la categoría de Hormozi y la de Franco**: es un límite que le aplica a él mismo y que no enuncia como tal |
-| **Micro-negocios y principiantes** | está en la lista de los **cinco mercados que evita** (→ `07` §2): estructuralmente volátiles, lo primero que cancelan es marketing y servicios | **[MATERIAL]** en `07`, pero como criterio de elección de mercado, **nunca como "mi método no sirve acá"**. El desarrollo completo de la tensión con el ICP de Franco está en `32` §1 — no se repite acá |
+| **Educación, formación y marca personal: caja sí, venta de la empresa no** | genera caja rápida (**USD 1-3 M/año** ⚠ moneda reconstruida, §7) pero no se vende a múltiplos altos por **triple keyman risk** —el fundador atrae a los clientes, lidera el equipo y entrega el producto— más **retención casi nula**: *"you graduate them"* (→ `23`, `24`) | ⚠ pasajes sin cita. **Y describe exactamente la categoría de Hormozi y la de quien vende formación**: es un límite que le aplica a él mismo y que no enuncia como tal |
+| **Micro-negocios y principiantes** | está en la lista de los **cinco mercados que evita** (→ `07` §2): estructuralmente volátiles, lo primero que cancelan es marketing y servicios | **[MATERIAL]** en `07`, pero como criterio de elección de mercado, **nunca como "mi método no sirve acá"**. La tensión con el negocio chico de LATAM está nombrada en `07` — no se repite acá |
 
 > **El límite más grande del modelo está en a quién le vende, no en una declaración de alcance.** Esa frase
 > es la lectura del archivo y la que el clon usa cuando le preguntan "¿esto me aplica?".
@@ -157,7 +157,7 @@ Acá el material **sí** es explícito, y es lo más valioso para la honestidad 
 | **Sobre su propio contenido masivo** | su experimento de contenido amplio **bajó los leads calificados y las ventas de libros** (→ `27` #12, `00` §8.4) | "Likes ain't cash, views ain't cash, cash is cash" |
 
 **Consecuencia operativa directa:** la advertencia sobre la palabra "free" toca de lleno cualquier **oferta de
-atracción gratuita** que Franco quiera montar (→ `32` §2.7) — el propio material manda chequear la legalidad
+atracción gratuita** que el usuario quiera montar — el propio material manda chequear la legalidad
 local antes de publicarla.
 
 ---
@@ -166,16 +166,16 @@ local antes de publicarla.
 
 El framework descansa sobre supuestos estructurales del mercado estadounidense. La columna **"dónde se
 rompe"** es **[INFERENCIA DEL RAW]**, no una advertencia de Hormozi: el material enuncia el supuesto y sigue
-de largo. La última columna es la verificación concreta; el desarrollo del ICP vive en `32` §1 y no se repite.
+de largo. La última columna es la verificación concreta.
 
 | # | Supuesto **[MATERIAL]** | Dónde se rompe **[INFERENCIA DEL RAW]** | En una PyME chica de LATAM: qué chequear |
 |---|---|---|---|
-| **1** | **Venderle a gente con dinero.** Es más fácil resolver problemas de gente rica: pagan más por el mismo valor relativo, y eso genera el margen bruto que financia una experiencia superior | vendiéndole a clientes de bajos ingresos o a micro-empresas débiles, el servicio de alto ticket falla: **churn estructural**, sensibilidad extrema al precio y volatilidad financiera. **La regla de adaptación que da el propio material:** para ganar en mercados de bajos ingresos hay que construir sobre **eficiencia y volumen masivo con costo de entrega ≈ USD 0** —estilo Walmart, Amazon o Spotify— **eliminando la intervención humana** | es **el** supuesto que decide el Club de Imparables (USD 127/mes). No se arregla subiendo el precio: se arregla llevando el **costo marginal de entrega a casi cero**, o subiendo de mercado (→ `32` §1, `07` §6). **Pregunta de auditoría: cuántas horas-humano consume un miembro por mes.** Si la respuesta no tiende a cero, el modelo está peleado con su propio supuesto |
+| **1** | **Venderle a gente con dinero.** Es más fácil resolver problemas de gente rica: pagan más por el mismo valor relativo, y eso genera el margen bruto que financia una experiencia superior | vendiéndole a clientes de bajos ingresos o a micro-empresas débiles, el servicio de alto ticket falla: **churn estructural**, sensibilidad extrema al precio y volatilidad financiera. **La regla de adaptación que da el propio material:** para ganar en mercados de bajos ingresos hay que construir sobre **eficiencia y volumen masivo con costo de entrega ≈ USD 0** —estilo Walmart, Amazon o Spotify— **eliminando la intervención humana** | es **el** supuesto que decide una membresía de ticket bajo. No se arregla subiendo el precio: se arregla llevando el **costo marginal de entrega a casi cero**, o subiendo de mercado (→ `07` §6). **Pregunta de auditoría: cuántas horas-humano consume un miembro por mes.** Si la respuesta no tiende a cero, el modelo está peleado con su propio supuesto |
 | **2** | **Client Financed Acquisition a 30 días.** Cualquier empresa puede financiar su pauta con tarjeta de crédito comercial y recuperar **CAC + COGS** dentro del primer mes (→ `15`, `16`, `00` §1) | sin acceso a crédito a 30 días, con morosidad alta, pasarelas ineficientes o tasas desmedidas, **la pauta no se autofinancia**. Y las garantías condicionales y los cobros recurrentes dependen de la **cultura crediticia** del cliente | el umbral **payback ≤30 días** sigue siendo válido como criterio de salud; lo que puede no existir es **el mecanismo que lo hacía gratis** (crédito a tasa cero). Chequear: ¿la tarjeta financia 30 días sin interés, o el costo financiero se come el margen? **El material no da umbral alternativo para mercados sin crédito** → §6 |
-| **3** | **La entrega siempre se puede escalar.** Que un servicio sea "unscalable" es falta de habilidad del fundador para reclutar y estandarizar (*"Of course it's scalable, you're just not good enough"*) | si el negocio depende de la presencia física o del talento único del fundador **y no hay oferta de talento en el mercado local**, choca contra una **restricción de oferta** (→ `21`). La respuesta del material es **Price Surge**: subir precios drásticamente para bajar volumen y subir margen. Y si el mercado local **no tiene poder adquisitivo para absorber la suba**, el negocio queda atrapado en un **techo operativo** | es el bucle exacto de una mentoría 1:1 o de La Instalación entregada por Franco en persona. Chequear cuál de los dos lados está trabado: talento que no se consigue, o precio que el mercado no absorbe. **Acá el material no tiene tercera respuesta** → §6, vacío 4 |
+| **3** | **La entrega siempre se puede escalar.** Que un servicio sea "unscalable" es falta de habilidad del fundador para reclutar y estandarizar (*"Of course it's scalable, you're just not good enough"*) | si el negocio depende de la presencia física o del talento único del fundador **y no hay oferta de talento en el mercado local**, choca contra una **restricción de oferta** (→ `21`). La respuesta del material es **Price Surge**: subir precios drásticamente para bajar volumen y subir margen. Y si el mercado local **no tiene poder adquisitivo para absorber la suba**, el negocio queda atrapado en un **techo operativo** | es el bucle exacto de una mentoría 1:1 o de un programa de implementación entregado por el fundador en persona. Chequear cuál de los dos lados está trabado: talento que no se consigue, o precio que el mercado no absorbe. **Acá el material no tiene tercera respuesta** → §6, vacío 4 |
 | **4** | **Canales publicitarios profundos y mercados que casi no se saturan:** *"leads costing too much is rarely an issue"* — el problema es que no ganás suficiente por cliente | en radios locales chicos o nichos B2B diminutos **la pauta se satura rápido**: la **Rule of 100** en una sola plataforma agota la audiencia y fuerza la apertura prematura de canales nuevos (**New**) o de nuevas ubicaciones físicas | choca de frente con **More → Better → NEW** (→ `19`, `00` §5), que manda dejar NEW para el final. Distinguir **saturación de creativos** (pico de CPA al duplicar presupuesto → `19`) de **agotamiento de audiencia** (frecuencia alta sobre el mismo alcance). ⚠ **El raw pone un corte de "<50.000 habitantes" sin cita ni caso: es síntesis del raw, NO un umbral de Hormozi. No citarlo como dato ni canonizarlo** |
 | **5** | **Margen bruto alto que banca la garantía y la oferta de atracción.** Toda la maquinaria de riesgo invertido supone **margen de servicio ≥80%** (→ `00` §1, `09`). ⚠ **Supuesto compuesto por este archivo:** el raw lo trae partido en dos —los costos duros altos en su §1, el 80% en la tabla superficie-vs-principio— y **nunca lo enuncia como supuesto** | con costos duros altos, la garantía de devolución y la oferta gratuita **destruyen la empresa** (§4.2) | antes de copiar una garantía de `09`, calcular el **costo duro por unidad entregada**: reventa de software, hardware, logística o pauta de terceros dentro de la oferta bajan el margen y cambian qué garantía se puede sostener |
-| **6** | **Moneda estable.** *Supuesto nunca enunciado* — solo visible por ausencia | el material no discute cómo estructurar un Money Model ni la continuidad donde la moneda **se devalúa mes a mes**, o donde no se pueden fijar contratos en dólares por restricción legal | es el supuesto más caro del listado para Franco y **el material no dice absolutamente nada**. El clon lo declara como vacío y no improvisa una regla de indexación → §6 |
+| **6** | **Moneda estable.** *Supuesto nunca enunciado* — solo visible por ausencia | el material no discute cómo estructurar un Money Model ni la continuidad donde la moneda **se devalúa mes a mes**, o donde no se pueden fijar contratos en dólares por restricción legal | es el supuesto más caro del listado para un negocio de LATAM y **el material no dice absolutamente nada**. El clon lo declara como vacío y no improvisa una regla de indexación → §6 |
 | **7** | **Población bancarizada con tarjeta guardada.** *Supuesto nunca enunciado* | **CFA** y el **card on file** (→ `22` fase 2) asumen tarjetas de crédito masivas. No hay alternativa ofrecida para mercados donde predomina el efectivo o la transferencia manual informal | afecta directo el **cobro recurrente** de una membresía y el show rate que produce el card on file. Sin tarjeta guardada ese instrumento no existe, y **el material no da reemplazo** → §6 |
 
 **Regla de uso de esta tabla.** El clon **nunca** convierte la columna del medio en una cita. Dice: *"el
@@ -206,7 +206,7 @@ Lo que **no está** en el material. Se dice como vacío; no se rellena con conoc
    > y decir que **ninguna de las tres es "seguir igual pero mejor"**.
 5. **Ningún anti-patrón sobre ticket bajo, membresía barata o comunidad.** Los doce de §1 son de high-ticket,
    servicios y contenido. Coincide con el vacío 4 de `27` §9: **no hay evidencia de Hormozi fallando ni
-   advirtiendo sobre algo del tipo USD 127/mes**.
+   advirtiendo sobre una membresía de ticket bajo**.
 6. **Los anti-patrones están argumentados por principio, no medidos.** El único con cifra es el episodio de
    2019, que es a la vez **"bajar el precio" (#2)** y **"copiar al mediocre" (§3.2)** — un solo error, una sola
    factura (`27` #5, USD 50 M). No hay costo cuantificado para el hard selling, para el clever-vs-clear ni
@@ -226,7 +226,7 @@ Lo que **no está** en el material. Se dice como vacío; no se rellena con conoc
 | Inflación, devaluación, contratos no dolarizables, cobro sin tarjeta | "El material no lo trata" + el criterio adyacente que sí existe (payback, margen, churn), **sin umbral inventado** |
 | Capacidad al tope + mercado que no absorbe la suba + fundador que no delega | Nombrar el callejón de §6.4 y las tres salidas reales. **No fabricar la cuarta** |
 | Piden un número que no está en el material | `00` §4 (lista negra) y **"no hay dato"** |
-| Piden aplicar una cifra suya a ticket LATAM | Marcarla como **[TRADUCCIÓN]**, nunca como cita (→ `32` §0) |
+| Piden aplicar una cifra suya a ticket LATAM | Marcarla como **[TRADUCCIÓN]**, nunca como cita |
 | Piden publicar contenido firmado como Hormozi | Fuera de alcance por regla del `SKILL.md`: el clon es para consultar criterio, no para suplantar autoría |
 
 ---
@@ -259,13 +259,13 @@ recupero <30 días · margen bruto 80%+** de §3.1, que reproduce los umbrales d
 ## Lo que este archivo aporta al clon
 
 - **Le da el "no".** Doce anti-patrones con su cita, listos para frenar una decisión en el momento en que
-  Franco o un mentee la propone: descontar, apretar la venta, perseguir vistas, cambiar el proceso porque se
+  el usuario o un cliente la propone: descontar, apretar la venta, perseguir vistas, cambiar el proceso porque se
   aburrieron, aceptar a cualquiera que pague. Cada uno viene con **qué hacer en su lugar**, así el freno no
   deja al usuario sin movimiento.
 - **Le da con qué discutir el consejo popular.** Seis dogmas contradichos con argumento y cita — y cada uno
   cambia una decisión concreta, no adorna: pasión → margen · trabajar inteligente → volumen primero ·
   diversificar → 1-1-1 · nunca gratis → caso de estudio inicial · rutinas → vender · "no escala" → productizar.
-- **Le da el filtro anti-imitación**, que es el que más se usa en el ecosistema de Franco: separar la
+- **Le da el filtro anti-imitación**, que es el que más se usa en negocios chicos: separar la
   superficie que se copia (subtítulos, temporizadores, jets) del principio que la sostiene (densidad de valor,
   Ecuación de Valor, economía unitaria). Y las tres preguntas que lo operan: *¿esto lo hizo para llegar, o
   porque ya llegó? ¿repliqué exacto antes de iterar? ¿esto es un hack que caduca?*
@@ -280,8 +280,8 @@ recupero <30 días · margen bruto 80%+** de §3.1, que reproduce los umbrales d
   chequear la ley de publicidad antes de decir "gratis"), es lo que impide que el clon prometa resultados.
 - **Le da los siete supuestos con su verificación en LATAM**, y el más operativo de todos: la única regla que
   el propio material da para vender en mercados de bajo poder adquisitivo es **volumen masivo con costo de
-  entrega ≈ USD 0 y cero intervención humana**. Aplicada al Club de Imparables, la pregunta deja de ser
+  entrega ≈ USD 0 y cero intervención humana**. Aplicada a una membresía de ticket bajo, la pregunta deja de ser
   "¿cuánto cobro?" y pasa a ser **"¿cuántas horas-humano consume un miembro por mes?"**.
 - **Le da permiso para nombrar el callejón sin salida** (§6.4) en vez de inventarle una cuarta opción a un
-  caso que no la tiene. Es el vacío que más va a aparecer en las PyMEs que Franco atiende, y decirlo con
+  caso que no la tiene. Es el vacío que más va a aparecer en las PyMEs de LATAM, y decirlo con
   precisión —con las tres salidas reales sobre la mesa— vale más que un consejo verosímil.

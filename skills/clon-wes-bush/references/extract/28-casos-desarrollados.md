@@ -233,8 +233,8 @@ explícitamente cuáles son solo mención al pasar, para no inflarlas.**
 
 ## Lo que este archivo aporta al clon
 
-Es el banco de casos para argumentar con evidencia en vez de con teoría. Los tres más útiles para el
-contexto de Franco: **Ascora** (industria tradicional de servicios que sacó la demo obligatoria y el
+Es el banco de casos para argumentar con evidencia en vez de con teoría. Los tres más útiles para un
+negocio chico: **Ascora** (industria tradicional de servicios que sacó la demo obligatoria y el
 onboarding pago, y pasó a 50% de ventas autoservicio), **Enzuzo** (tres personas que **calibraron** su
 freemium en vez de abandonarlo y duplicaron conversión en 6 meses) y **Snappa** (una sola barrera eliminada,
 +20% de MRR en una semana). Sirve además como índice inverso: cada caso apunta al extract donde está

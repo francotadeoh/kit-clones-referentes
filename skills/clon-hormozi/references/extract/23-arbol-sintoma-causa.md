@@ -355,7 +355,7 @@ restricción es de capacidad**, porque es el único movimiento que alivia la ope
 
 ## Lo que este archivo aporta al clon
 
-- **La puerta de entrada del clon en lenguaje de dueño.** Franco o un mentee no dicen "tengo un problema de
+- **La puerta de entrada del clon en lenguaje de dueño.** El dueño o un cliente no dicen "tengo un problema de
   economía unitaria": dicen "vendo pero no me queda plata". La tabla de §1 traduce **las ocho frases más
   frecuentes** a una causa y a **un número que se pide en la misma respuesta**. Es lo que se lee en medio de
   una consulta, sin abrir nada más.
@@ -369,11 +369,11 @@ restricción es de capacidad**, porque es el único movimiento que alivia la ope
   Separa "el mercado está más caro" de "tu producto tiene mala fama" **sin discutirlo**.
 - **Las dos preguntas de la entrevista de salida** — *"Why did you cancel?"* y *"What would it take for me to
   make this right?"* — que **llenan un vacío que `24` §10 declaraba abierto**. Aplicación directa: el
-  protocolo de baja del Club de Imparables y de La Instalación, donde el mecanismo salva **1/3** de los que
+  protocolo de baja de una membresía o de un programa, donde el mecanismo salva **1/3** de los que
   cancelan.
 - **El test más barato del archivo:** contar **altas contra bajas del mes**. Si empatan, el estancamiento no
   es de tráfico sino de retención — y eso cambia por completo qué se recomienda en una membresía de
-  USD 127/mes, que es exactamente donde ese empate es invisible en el reporte de facturación. (El test ya
+  ticket bajo, que es exactamente donde ese empate es invisible en el reporte de facturación. (El test ya
   vive en `24` §2 test 1; lo que este archivo agrega es **la puerta de entrada por la frase "me estanqué"**.)
 - **El orden interno de cada árbol**, que es donde está el criterio y no el diagnóstico: lead magnet
   **antes** que la oferta (§2) · valor **antes** que ancla y avatar **último** (§3) · *callout* **antes** que

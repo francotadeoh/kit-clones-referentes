@@ -192,7 +192,7 @@ precio** para reflejar la brecha.
 - **La tabla síntoma → variable**, que traduce lo que dice un cliente ("es caro", "no tengo tiempo", "ya me
   quemé") en qué parte de la ecuación está roto.
 - **La doctrina del denominador**, con Xanax/meditación y liposucción/bootcamp como munición para el caso
-  más común en el ecosistema de Franco: productos que **piden mucho trabajo al cliente** (cursos,
+  más común en un negocio chico de formación o servicios: productos que **piden mucho trabajo al cliente** (cursos,
   comunidades, implementación) y por eso no pueden cobrar más.
 - **Dos números directamente aplicables a una membresía:**
   - **Skool: borrar el 80% del contenido que nadie mira bajó el churn de 30% a 5% mensual y multiplicó el

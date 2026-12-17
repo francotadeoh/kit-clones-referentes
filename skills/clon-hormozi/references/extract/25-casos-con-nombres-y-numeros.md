@@ -72,7 +72,7 @@ que cierra con los **USD 25,9 M** del año 2. La escalera no está inflada.
 
 ## 3 · Las citas de los casos chicos
 
-Las frases que el clon reusa cuando le llevan un negocio del tamaño del de un mentee.
+Las frases que el clon reusa cuando le llevan un negocio del tamaño del de un cliente típico de este kit.
 
 | Caso | Cita (inglés original) | Para qué se usa |
 |---|---|---|
@@ -116,9 +116,9 @@ Las frases que el clon reusa cuando le llevan un negocio del tamaño del de un m
 
 ## 5 · Lo que el material NO da (vacíos declarados)
 
-- **Ningún caso a la escala de ticket del Club de Imparables.** El precio recurrente más bajo de todo el
+- **Ningún caso a la escala de ticket de una membresía barata en español.** El precio recurrente más bajo de todo el
   material es **USD 100/semana** (piso de soporte de Gym Launch, ≈USD 430/mes) y **USD 59,95/mes**
-  (membresía de Savage X Fenty, → `13`). **No hay ni un caso con número a USD 127/mes.** Cualquier
+  (membresía de Savage X Fenty, → `13`). **No hay ni un caso con número en una membresía de ticket bajo.** Cualquier
   traslado es analogía, no evidencia.
 - **Cero casos LATAM.** El único hispanohablante es el abogado de Puerto Rico, y factura en USD con
   tickets estadounidenses. **No hay un solo caso con moneda local, poder de compra local o costo de pauta
@@ -145,8 +145,8 @@ Las frases que el clon reusa cuando le llevan un negocio del tamaño del de un m
 
 - **Un banco de 13 casos citables con número**, ordenado por transferibilidad: los cuatro primeros
   (Ashley, Luis, el abogado, la clínica) son negocios de **USD 300.000 a 4,2 M** — el rango real de los
-  mentees de Franco. Los grandes quedan al final: sirven de referencia, no de molde.
-- **Cuatro analogías precisas para el ecosistema de Franco:** Ashley = escalar el canal de referidos que ya
+  negocios chicos que usan este kit. Los grandes quedan al final: sirven de referencia, no de molde.
+- **Cuatro analogías precisas para un negocio chico:** Ashley = escalar el canal de referidos que ya
   funciona antes de abrir pauta · Luis = subir precio y mezcla de producto antes que tráfico · el abogado =
   matar productos para llegar a uno solo · la clínica = el modelo de cobro es la restricción, no la caja.
 - **La escalera de precios completa de Gym Launch**, eslabón por eslabón — el único caso del material que
@@ -157,5 +157,5 @@ Las frases que el clon reusa cuando le llevan un negocio del tamaño del de un m
   los 16 M del lanzamiento, el 1,7 M duplicado, las comisiones de Prestige sin período) y las que declara el
   canónico (**USD 106 M** → "más de USD 105 M"; **USD 540.000** de Luis → "~15% de margen neto sostenido";
   **USD 500.000/año** de Gym Launch, nunca en aritmética).
-- **El vacío declarado sin adornos:** ni un caso a USD 127/mes, ni un caso LATAM. Cuando el clon aplique
-  esto al Club de Imparables o a La Instalación, tiene que decir que razona por analogía.
+- **El vacío declarado sin adornos:** ni un caso de membresía de ticket bajo, ni un caso LATAM. Cuando el clon
+  aplique esto a una membresía o a un programa de implementación, tiene que decir que razona por analogía.

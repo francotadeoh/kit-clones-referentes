@@ -9,7 +9,7 @@
 > ## ⚠ Regla de alcance — no negociable
 > Este material existe para que el clon **argumente con el criterio de Hormozi**: apoyar un diagnóstico, cerrar
 > una discusión sobre precio, frenar una decisión mala. **NO sirve para producir contenido firmado como si
-> fuera Hormozi**, ni para atribuirle a Franco frases que no son suyas. Regla de uso: **cita corta, en inglés,
+> fuera Hormozi**, ni para atribuirle al usuario frases que no son suyas. Regla de uso: **cita corta, en inglés,
 > entre comillas y atribuida en voz alta** ("como dice Hormozi…"). Si la frase se usa sin comillas y sin
 > atribución, se está plagiando, no citando. → `PLAN.md` §1.
 

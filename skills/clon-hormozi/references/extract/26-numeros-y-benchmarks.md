@@ -157,8 +157,8 @@ manda es >20% pausar pauta / >30% rediseñar producto.
 - **Múltiplos de valuación**, **benchmarks de afiliados y referidos**, **ratios de estructura de equipo**
   (headcount por dólar facturado, span of control).
 - **Retención de bajo ticket**: los benchmarks son de plataforma general (Skool 18-20%) y B2B enterprise
-  (≥80% anual). **No hay dato para una membresía hispanohablante barata** — toda proyección del Club de
-  Imparables se apoya en el promedio de Skool y **debe decirse como préstamo**.
+  (≥80% anual). **No hay dato para una membresía hispanohablante barata** — toda proyección de una
+  membresía así se apoya en el promedio de Skool y **debe decirse como préstamo**.
 - **Nada ajustado a LATAM.** Los montos absolutos (USD 10-20 por cita, USD 5 por guion, USD 100/día,
   USD 19-20 de depósito) son de EE.UU.: se traducen, no se copian.
 
@@ -175,7 +175,7 @@ manda es >20% pausar pauta / >30% rediseñar producto.
   abajo del piso —49% contra 70%— y el arreglo es este".
 - **El diagnóstico que `22` declaró vacío**: show rate y offer rate, con la lectura no obvia — **offer rate
   bajo = segmentación publicitaria, no guion** — que completa el árbol de `23`.
-- **Tres tasas de adopción que dimensionan decisiones de Franco:** **20% de take rate** al crear un tier 5-10×
+- **Tres tasas de adopción que dimensionan decisiones de un negocio chico:** **20% de take rate** al crear un tier 5-10×
   arriba (cuánta mentoría 1:1 sostiene la membresía), **15-20% de adopción del prepago anual** (cuánta caja
   entra con "pagá 10 y llevate 12") y **>10% de cancelación como alarma de garantía** (cuándo la garantía está
   mal escrita, no cuándo el cliente es malo).
@@ -183,4 +183,4 @@ manda es >20% pausar pauta / >30% rediseñar producto.
   mal etiquetado como LTV:CAC, el churn en dos escalones y no en uno, el 1× vs. 2× de CAC+COGS a 30 días, y el
   **~350 piezas/semana que no se deriva de los datos** (35.000 en 40 meses dan ~200).
 - **El límite honesto para el ticket LATAM**: no existe benchmark de retención de membresía barata en español;
-  toda proyección del Club se apoya en Skool y se declara como préstamo, no como dato.
+  toda proyección de una membresía así se apoya en Skool y se declara como préstamo, no como dato.

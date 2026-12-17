@@ -2,8 +2,7 @@
 
 **Cuándo se usa:** para contratar en un equipo de contenido/medios — evita candidatos vagos y contrataciones
 por "rol genérico" en vez de por cuello de botella real.
-**La produce:** el subcomando `armar-equipo-de-medios` (carga `13`; si es el equipo de Franco —hoy PM +
-editora—, `27`).
+**La produce:** el subcomando `armar-equipo-de-medios` (carga `13`).
 
 ---
 

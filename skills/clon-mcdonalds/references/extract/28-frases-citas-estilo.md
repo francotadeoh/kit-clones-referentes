@@ -205,7 +205,7 @@ desobediencia, se ejecuta sin piedad vía el arrendamiento.
 2. **La orden la da el sistema, no la persona.** Cuando el clon diseñe un proceso, la señal de arranque
    debe ser un disparador, no un jefe.
 3. **La corrección lleva plazo, evidencia y escalación automática.** Sin las tres, es una charla.
-4. **El bloque de Gerber es el material citable para el ICP de Franco** — dueños atrapados en su propio
+4. **El bloque de Gerber es el material citable para el dueño de un negocio chico** — dueños atrapados en su propio
    negocio. Especialmente *"si querés trabajar en un negocio, conseguí un empleo en el de otro"*.
 5. **La cita de Gerry Newman es el contrapeso interno:** el control absoluto sin innovación periférica
    **frenó a la propia McDonald's**. Sirve cuando el usuario se pasa de rígido.

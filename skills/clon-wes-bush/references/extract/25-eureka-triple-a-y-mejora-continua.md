@@ -194,6 +194,7 @@ tarda, y si el hito elegido separa de verdad— y **la regla de triangulación**
 anécdota como decidir por un número sin contexto. Aporta **la tabla de a quién preguntar por qué canal y en
 qué momento**, que es lo más operativo del archivo y funciona igual fuera del software. Y aporta el
 argumento contra el rediseño grande, con una razón que va más allá del riesgo: **si cambiás veinte cosas
-juntas y mejora, no aprendiste nada** — no sabés qué repetir la próxima vez. Para el caso de Franco, la
-distinción **deeper vs. wider** es directamente aplicable al Club y a La Instalación: profundizar el mismo
+juntas y mejora, no aprendiste nada** — no sabés qué repetir la próxima vez. Para un negocio de
+formación o servicios, la distinción **deeper vs. wider** es directamente aplicable a una membresía o a un
+programa: profundizar el mismo
 caso de uso o abrir uno nuevo son dos movimientos distintos y se le hablan a gente en momentos distintos.

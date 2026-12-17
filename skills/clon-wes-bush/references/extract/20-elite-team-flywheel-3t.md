@@ -293,7 +293,7 @@ Es el componente que le da al clon una postura clara frente a la pregunta "¿a q
 respuesta por defecto es nadie, y hay que justificar lo contrario con el RPE**. Aporta tres herramientas
 directas: **el 3T** para vaciar la agenda del fundador, **la auditoría de cuatro marcadores por tarea** —que
 es lo que permite mover una tarea que *está saliendo bien* porque a la persona no la motiva—, y **la regla de
-congelación**: si la contratación te baja de nivel de RPE, no va. Para el caso de Franco lo más aplicable es
+congelación**: si la contratación te baja de nivel de RPE, no va. Para un negocio chico lo más aplicable es
 la aritmética del solopreneur (US$300k con una persona ya es nivel 3) y la división de dos cofundadores en
 Visionario+GTM / Integrador+Producto. Y deja resuelta la frontera con `clon-mcdonalds`: acá se delega **para
 que la tarea desaparezca**; allá, **para que la haga otro igual de bien**.

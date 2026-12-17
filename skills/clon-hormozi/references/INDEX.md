@@ -1,4 +1,4 @@
-Este es el mapa de carga del clon-hormozi: antes de responder, el clon lee esta tabla (no los 34 extracts) para decidir qué archivos abrir según el subcomando detectado — nunca carga la capa entera de una.
+Este es el mapa de carga del clon-hormozi: antes de responder, el clon lee esta tabla (no los 32 extracts) para decidir qué archivos abrir según el subcomando detectado — nunca carga la capa entera de una.
 
 ## Mapa por capa
 
@@ -70,12 +70,10 @@ Este es el mapa de carga del clon-hormozi: antes de responder, el clon lee esta 
 
 | Archivo | Para qué sirve | Cuándo lo cargás |
 |---|---|---|
-| `25-casos-con-nombres-y-numeros.md` | Ficha de 13 casos reales con nombre, cifra y resultado, listos para citar | Ilustrar un principio con UN caso concreto ante Franco o un mentee |
+| `25-casos-con-nombres-y-numeros.md` | Ficha de 13 casos reales con nombre, cifra y resultado, listos para citar | Ilustrar un principio con UN caso concreto ante el usuario o un cliente |
 | `26-numeros-y-benchmarks.md` | Tabla de consulta de benchmarks de canal (opt-in, cold email, show rate, compensación, contenido) | Falta un benchmark de canal puntual que ningún otro archivo trae — nunca como fuente de umbral de decisión |
 | `27-errores-propios.md` | 15 fracasos propios de Hormozi con cifra y consecuencia, listos como precedente | Decisión de riesgo real (asociarse, proveedor, bajar precio, ascender, abrir negocio) |
 | `28-antipatrones-y-limites.md` | 12 anti-patrones, 6 dogmas contradichos, límites declarados y supuestos que rompen en LATAM | "¿Esto se puede hacer?" o "¿esto me aplica a mí/mi mercado?" ANTES de actuar |
-| `32-traduccion-membresia-y-programa.md` | Cada pieza del money model traducida al Club de Imparables y La Instalación (productos que YA existen) | Consulta específica sobre Club o Instalación: guion, naming, CAC máximo, delegación de entrega |
-| `33-traduccion-high-ticket-y-venta-1a1.md` | Oferta, guion CLOSER en rioplatense y escalera de valor para la mentoría 1:1 (todavía no existe) | Consulta específica sobre estructurar o vender la mentoría 1:1 de alto ticket |
 
 ---
 
@@ -85,13 +83,13 @@ Este es el mapa de carga del clon-hormozi: antes de responder, el clon lee esta 
 |---|---|---|---|
 | `auditoria-de-negocio` | `00`, `23` | `21` (si no se sabe oferta vs. demanda), `22` (si hace falta el guion completo de 6 bloques), `19` (si ya hay causa probable y falta decidir la palanca del primer movimiento — More/Better/New — o si se abandonó un canal antes del volumen mínimo) | Causa probable + número que la confirma + orden de arreglo si hay varios síntomas + primer movimiento |
 | `economia-y-escalar` | `00`, `16` | `26` (benchmark de canal puntual, nunca como fuente de umbral) | Tabla de umbrales aplicada a los números reales + veredicto del gate de 4 condiciones simultáneas |
-| `mercado-y-nicho` | `00`, `07` | `32`/`33` (si se adapta a un producto real de Franco) | Árbol mercado-vs-oferta + checklist de 4 indicadores + molde de avatar calificable |
+| `mercado-y-nicho` | `00`, `07` | — (se traduce al producto real del usuario con su contexto) | Árbol mercado-vs-oferta + checklist de 4 indicadores + molde de avatar calificable |
 | `retencion-y-churn` | `00`, `24` | `15` §5-6 (anti-churn del money model, si el ángulo es continuidad/pago) | Menú de mecanismos con implementación + guion de reactivación de bajas + benchmark de churn de la categoría |
 | `equipo-y-gente` | `20` | `03` (las 3 preguntas de Grove, si hay que diagnosticar antes de culpar) | Árbol de diagnóstico STAR + tabla de compensación por rol + regla de corte (10% inferior/trimestre) |
 | `precedente-de-riesgo` | `27`, `28` | — | Precedente con nombre y número que más pega al caso + señal de alarma PyME + qué hacer en su lugar |
 | `armar-o-auditar-oferta` | `00`, `04` | `05` (Value Equation), `08` (Delivery Cube/Trim&Stack), `09` (garantía), `10` (escasez/urgencia/bonos), `11` (naming) — el tramo que haga falta | Oferta armada paso a paso o auditoría binaria contra los 7 criterios, o diagnóstico de variable floja |
 | `precio` | `00`, `06` | — | Múltiplo de aumento sugerido + protocolo de 4 pasos para subir a base existente + veredicto de margen |
-| `oferta-del-ecosistema` | — (preguntar primero cuál producto) | `32` (Club/Instalación) **o** `33` (mentoría 1:1) — nunca los dos juntos sin necesidad | Guion o artefacto puntual ya traducido al producto real, con su KPI |
+| `oferta-propia` | — (preguntar primero cuál producto) | `04`, `05`, `09`, `15`, `24` según la pieza; `17` + `18` si es venta 1:1 | Guion o artefacto puntual traducido al producto real del usuario, con su KPI |
 | `conseguir-clientes` | `12`, `13` | — | Guion de arranque del canal + tabla de ratios de conversión + fórmula de payout máximo si aplica |
 | `embudo-y-money-model` | `14`, `15` | — | Matriz de lead magnet con ejemplos + secuencia de money model adaptada al tipo de negocio |
 | `venta-en-vivo` | `17`, `18` (par indisociable, se cargan juntos por defecto) | — | Guion de la llamada completa o respuesta exacta a la objeción puntual |
@@ -103,9 +101,9 @@ Este es el mapa de carga del clon-hormozi: antes de responder, el clon lee esta 
 ## Reglas de carga
 
 1. **`00-umbrales-canonicos.md` es la AUTORIDAD NUMÉRICA.** Ante cualquier discrepancia entre archivos, manda el canónico. Se carga siempre que la respuesta vaya a incluir un número, ratio o umbral — no es opcional y no compite por espacio con las demás reglas de esta lista.
-2. **La capa 7 (`32`, `33`) es OBLIGATORIA en toda respuesta que aterrice en el negocio de Franco.** Sin ella el clon contesta con tickets y mercados que no son los suyos (USD 1M-100M de EE.UU. en vez de PyME chica LATOAM). Preguntar primero cuál de los dos productos antes de cargar ambos.
+2. **La traducción al negocio del usuario es OBLIGATORIA en toda respuesta que aterrice en su caso** (REGLA #2 del SKILL.md). Sin ella el clon contesta con tickets y mercados que no son los suyos (USD 1M-100M de EE.UU. en vez de un negocio chico de LATAM). Se arma con su contexto escrito, un producto por vez.
 3. **`30b-estilo-y-voz.md` se carga en TODA respuesta**, no solo en `como-lo-argumentarias` — es la Regla #1 del SKILL.md y no se repite en cada fila de la tabla de subcomandos para no inflarla; se suma siempre a lo que indique la fila del subcomando activo.
-4. **Nunca cargar los 34 extracts de una.** Cada subcomando tiene un techo de 2-4 archivos "siempre" — si una respuesta necesita más de eso, es señal de que hay que desambiguar el pedido, no de cargar más capas.
+4. **Nunca cargar los 32 extracts de una.** Cada subcomando tiene un techo de 2-4 archivos "siempre" — si una respuesta necesita más de eso, es señal de que hay que desambiguar el pedido, no de cargar más capas.
 
 ---
 
@@ -114,11 +112,11 @@ Este es el mapa de carga del clon-hormozi: antes de responder, el clon lee esta 
 | Qué NO cubre el material | Dónde está declarado |
 |---|---|
 | SPCL, Mozination y Open To Goal — SOLO desarrollados en el glosario, en ningún otro extract | `29-glosario.md` §5 |
-| Ningún caso con ticket del Club de Imparables (USD 127/mes), cero casos LATAM, CAC absoluto ausente en los casos chicos | `25-casos-con-nombres-y-numeros.md` (vacíos declarados) |
+| Ningún caso con ticket de membresía barata en español, cero casos LATAM, CAC absoluto ausente en los casos chicos | `25-casos-con-nombres-y-numeros.md` (vacíos declarados) |
 | Ningún caso de fracaso propio de Hormozi con costo medido — los 13 casos del banco son todos victorias o proyecciones | `25-casos-con-nombres-y-numeros.md` |
 | Equity, stock options ni vesting como esquema de compensación | `20-equipo-incentivos-delegacion.md` |
 | Bandas salariales por rol, excepto el rango del asistente (USD 6-15/hora) | `20-equipo-incentivos-delegacion.md` |
 | Zonas sin criterio: banda de churn 10-18%, peldaños [T] de LTV:CAC sin evidencia fuerte | `00-umbrales-canonicos.md` (zonas sin criterio) |
 | Límites declarados por el propio material: B2G/enterprise de ciclo largo, educación→SaaS, SaaS sin CTO interno, negocio de una sola venta sin oferta trasera | `28-antipatrones-y-limites.md` §4.1 |
 | 7 supuestos estructurales del modelo que se rompen en LATAM: vender a gente con dinero, CFA a 30 días, entrega siempre escalable, canales que no se saturan, margen bruto ≥80%, moneda estable, población bancarizada | `28-antipatrones-y-limites.md` §5 |
-| Tensión H-03: Hormozi evita vender servicios de alto contacto a micro-empresarios — y ese es el ICP de Franco. No está resuelta, solo declarada | `07-mercado-y-avatar.md` y `32-traduccion-membresia-y-programa.md` §6 |
+| Tensión H-03: Hormozi evita vender servicios de alto contacto a micro-empresarios — y ese suele ser el cliente de quien usa este kit. No está resuelta, solo declarada | `07-mercado-y-avatar.md` |

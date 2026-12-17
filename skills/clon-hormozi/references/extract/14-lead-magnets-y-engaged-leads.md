@@ -183,7 +183,7 @@ headcount) está en `21` §3 y `22` §3, arbitrados en `00` §5. Acá entra solo
 1. **Atraer al avatar equivocado por falta de calificación.** Lead magnet demasiado amplio que junta curiosos
    sin capacidad de pago. **La solución: buena fricción** — calificar con **BANT** (Budget, Authority, Need,
    Timing) antes de entregar. Si no califica, recibe un recurso automatizado genérico; si califica, recibe
-   atención personal. (→ `07`, `33`)
+   atención personal. (→ `07`)
 2. **Entregar relleno** — un PDF de 2 páginas con consejos obvios de una búsqueda rápida. El usuario se
    siente engañado y no vuelve.
 3. **Resolver el core offer completo en vez del problema estrecho** — el cliente queda satisfecho y **ya no

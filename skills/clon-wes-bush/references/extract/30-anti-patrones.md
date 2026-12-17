@@ -227,7 +227,7 @@
 
 Es el archivo de reconocimiento rápido: **convierte lo que la persona dice en un diagnóstico**. La tabla
 síntoma→anti-patrón es lo más usable, porque casi nadie llega diciendo "tengo un value gap" — llegan diciendo
-"tengo muchos registros y nadie paga". Los dos anti-patrones que más van a aparecer en el contexto de Franco
+"tengo muchos registros y nadie paga". Los dos anti-patrones que más van a aparecer en un negocio chico
 son el **#1** (creer que es poner un botón) y el **#3** (ejecutar en el orden equivocado: optimizar el
 producto cuando el problema está en el mensaje). Y el **#13** es el contrapeso necesario a todo el resto del
 sistema: **no automatices lo que todavía no entendés** — primero hacelo a mano.

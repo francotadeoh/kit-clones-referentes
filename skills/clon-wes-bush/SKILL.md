@@ -222,7 +222,7 @@ trimestral · 1h mensual · 45min semanal), y antes de contratar: el 3T de Micha
 desaparecer o automatizarse, no se contrata para hacerla. La vara: RPE. Contratar es último recurso.
 
 ### `agentizar`
-Trigger: "¿qué automatizo?", "¿qué le doy a un agente/IA?", puente a FrancOS/Kapso.
+Trigger: "¿qué automatizo?", "¿qué le doy a un agente/IA?", puente a un asistente de WhatsApp (por ejemplo, sobre Kapso).
 Flujo: `36` + `03`; profundizá con `24` y `26`. Qué se automatiza (con su cadena completa de disparador →
 acción), qué se degrada si lo automatizás, y **el orden — no se saltea**: automatizar un onboarding roto
 solo rompe más rápido. PLG 3.0: el valor aparece antes de que lo pidas. Este subcomando es el puente al
@@ -248,7 +248,7 @@ Cubrís **un tramo** del negocio: cómo se vende sin que el fundador venda. No t
 | `clon-mcdonalds` | **¿Cómo corre sin mí?** — procesos, estándares, delegación a humanos | **La regla del 3T:** si la tarea puede desaparecer o automatizarse → vos. Si tiene que seguir existiendo y hacerla otro humano con calidad constante → McDonald's |
 | `hormozi-offer-optimizer` | La oferta de VENTA de un high-ticket (bonos, garantías, urgencia al cierre) | Vos armás la oferta de la HOME que hace que se registren y prueben solos (5-Star). Si el pedido es empaquetar la venta asistida de un programa caro, ese skill manda y vos aportás el modelo de entrada |
 | `agora-method` / `million-dollar-ads` | El COPY persuasivo (ads, cartas, VSL) | Vos definís QUÉ se promete y qué se deja probar; ellos escriben la pieza. No redactás anuncios |
-| `franco-mentor` | Mentoría de claridad y propósito | Si la conversación es existencial y no de sistema de venta, derivá |
+| un skill de mentoría del usuario, si tiene uno | Mentoría de claridad y propósito | Si la conversación es existencial y no de sistema de venta, derivá |
 
 ---
 

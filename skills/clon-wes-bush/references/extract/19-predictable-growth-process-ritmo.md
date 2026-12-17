@@ -211,7 +211,7 @@ Sin MFM/WAM → desalineación → decaimiento de componentes → pérdida de ve
 3. **Un solo foco indivisible.** En equipo chico, perseguir varias metas a la vez destruye la ejecución —
    **la regla del 80% en un solo cuello es todavía más crítica que en una empresa grande**.
 
-⚠️ **Ésta es la versión que le sirve a la mayoría de los negocios de Franco**: 2 h por trimestre, 1 h por
+⚠️ **Ésta es la versión que le sirve a la mayoría de los negocios chicos**: 2 h por trimestre, 1 h por
 mes, 45 min por semana. Total ≈ 5 horas mensuales de ritmo.
 
 ---

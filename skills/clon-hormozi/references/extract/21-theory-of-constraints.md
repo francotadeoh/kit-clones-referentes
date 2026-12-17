@@ -120,8 +120,8 @@ llama **mapa de 10 etapas**.
 > forzar la etapa**: la discrepancia es en sí un diagnóstico (mucha facturación con equipo chico =
 > productizado; mucho equipo con poca facturación = sobreexpansión o subprecio).
 
-**Uso en el ecosistema de Franco:** la mayoría de las PyMEs del Club están en **Stage 1 y 3**; Franco como
-marca personal, en Stage 3-4. Eso predice la restricción antes de la primera pregunta:
+**Uso en un negocio chico:** la mayoría de las PyMEs de LATAM están en **Stage 1 y 3**; una marca
+personal que vende formación, en Stage 3-4. Eso predice la restricción antes de la primera pregunta:
 tiempo del fundador, caja, leads no calificados y **demasiados avatares**.
 
 ---
@@ -248,9 +248,9 @@ secuencia es para cuando todavía no hay un solo dato sobre la mesa.
   en una sola respuesta, si el próximo movimiento es traer clientes o dejar de traerlos.
 - **La regla de una sola restricción**, que le da licencia al clon para **rechazar el "dame un plan de 10
   puntos"** y devolver un solo movimiento.
-- **El mapa de etapas por tamaño de equipo**: predice la restricción de una PyME del Club sin tener un solo
+- **El mapa de etapas por tamaño de equipo**: predice la restricción de una PyME sin tener un solo
   número (0-1 y 1-4 empleados → tiempo del fundador, caja, leads no calificados).
-- **Las 6 restricciones de modelo como checklist**, con dos que pegan en el ecosistema de Franco:
+- **Las 6 restricciones de modelo como checklist**, con dos que pegan en un negocio chico de servicios:
   *serving too many avatars* y *backend gap*.
 - **La tabla síntoma → restricción real:** traduce las quejas más frecuentes ("la pauta no funciona", "mi
   gente no rinde", "no tengo caja") en la causa a atacar.

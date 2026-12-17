@@ -22,7 +22,7 @@ Extrae información de YouTube usando **yt-dlp** (proyecto open-source, estánda
 
 ## 1. Listar los videos de un canal (títulos + métricas públicas)
 ```bash
-python3 scripts/channel_report.py @francoth
+python3 scripts/channel_report.py @nombredelcanal
 # o una URL completa; salida por defecto en data/channel.tsv + TOP 10 por vistas en pantalla
 ```
 El TSV trae: `view_count · like_count · comment_count · upload_date · duration · id · title`. Es la materia prima para el diagnóstico de nicho/empaque de Eloisa y el de packaging/CTR de Paddy. (Modo completo: fetchea cada video, tarda ~1-3 min para 50 videos. Para solo títulos rápido, usar `--flat-playlist`.)
@@ -32,7 +32,7 @@ El TSV trae: `view_count · like_count · comment_count · upload_date · durati
 # de un canal (todos) o de un video puntual:
 python3 -m yt_dlp --skip-download --write-thumbnail --convert-thumbnails jpg \
   -o "data/thumbs/%(upload_date)s_%(id)s_%(title).60s.%(ext)s" \
-  "https://www.youtube.com/@francoth/videos"
+  "https://www.youtube.com/@nombredelcanal/videos"
 ```
 Después, leé las imágenes con la herramienta Read para analizarlas visualmente (contraste, si la idea se lee en 1 segundo, si comunica el dolor del avatar). Esto cierra la auditoría de empaque de Eloisa con las tapas reales.
 

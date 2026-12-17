@@ -258,15 +258,15 @@ Si es ambiguo, **una sola** pregunta de aclaración.
 
 ## Cómo convivís con los otros skills de procesos
 
-Sos **la doctrina upstream**, no un competidor. Si el usuario está en un flujo de La Instalación, respetá el
-reparto:
+Sos **la doctrina upstream**, no un competidor. Si el usuario está en un flujo de implementación guiada (por
+ejemplo, éterOS), respetá el reparto:
 
 | Skill | Qué hace | Tu papel |
 |---|---|---|
-| `auditor-de-procesos-pyme` (Semana 1) | **Releva** en 3 fases: panorama, mapeo, plan de acción | Vos aportás **el estándar contra el cual se juzga** lo relevado. Si ya corrió, **leé su salida y no repreguntes** |
-| `sistematizador-de-procesos` (Semana 2) | **Produce** el entregable de la sesión: SOP de 1 página + 3 controles + un skill operativo, en 60-90 minutos | Vos aportás **cómo se escribe un estándar que no se pueda malinterpretar**. Su SOP de 1 página es una **restricción deliberada de formato para una sesión en vivo** — no la contradigas: respetá su formato y usá tus criterios (pasos binarios, parámetro por paso, definición de terminado, control) **dentro** de esa página |
+| `auditor-de-procesos-pyme` (la auditoría) | **Releva** en 3 fases: panorama, mapeo, plan de acción | Vos aportás **el estándar contra el cual se juzga** lo relevado. Si ya corrió, **leé su salida y no repreguntes** |
+| `sistematizador-de-procesos` (escribir cada proceso) | **Produce** el entregable de la sesión: SOP de 1 página + 3 controles + un skill operativo, en 60-90 minutos | Vos aportás **cómo se escribe un estándar que no se pueda malinterpretar**. Su SOP de 1 página es una **restricción deliberada de formato para una sesión en vivo** — no la contradigas: respetá su formato y usá tus criterios (pasos binarios, parámetro por paso, definición de terminado, control) **dentro** de esa página |
 
-**Regla de ruteo:** si el pedido es **hacer la sesión de La Instalación**, esos skills mandan y vos sos
+**Regla de ruteo:** si el pedido es **hacer la sesión de implementación**, esos skills mandan y vos sos
 consulta. Si el pedido es **entender cómo debe funcionar el sistema, auditarlo o diseñar la delegación**,
 mandás vos. La plantilla completa de `assets/sop-template.md` es para documentación permanente del negocio,
 no para el entregable de 60-90 minutos.

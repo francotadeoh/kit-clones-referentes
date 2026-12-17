@@ -242,8 +242,8 @@ mejora neta), que `00` todavía no recoge. Ningún otro número de este raw toca
    como inversor**.
 3. **Ninguna garantía propia abusada a escala.** `09` trae el caso positivo; **falta el negativo**.
 4. **Ningún fracaso en ticket bajo, membresía o comunidad.** Todos ocurren en high-ticket, servicios o
-   producto físico: **no hay evidencia de Hormozi fallando en algo tipo USD 127/mes**. Vacío relevante para el
-   ecosistema de Franco.
+   producto físico: **no hay evidencia de Hormozi fallando en algo tipo membresía de ticket bajo**. Vacío relevante para
+   negocios chicos de LATAM.
 5. **El modelo de licencias no figura como fracaso**: el raw lo presenta como **la solución** al error de los
    reembolsos. Ante "qué salió mal con las licencias", la respuesta honesta es que **no lo cuenta**.
 6. **Nada legal, impositivo ni regulatorio.** **Un solo conflicto de sociedad** (el primer socio): nada sobre
@@ -264,20 +264,20 @@ mejora neta), que `00` todavía no recoge. Ningún otro número de este raw toca
 
 ## 10 · Traducción a escala PyME (LATAM, ticket bajo)
 
-Solo el mapeo error → señal de alarma. La mecánica de producto de Franco vive en `32` (membresía + programa).
+Solo el mapeo error → señal de alarma, para un negocio chico de servicios (membresía, programa, mentoría).
 
-| Error | Versión en el ecosistema de Franco → qué mirar |
+| Error | Versión en un negocio chico de servicios → qué mirar |
 |---|---|
 | 1 · Gimnasio premium | set, oficina o software antes de que el producto rinda → ROIC: ¿toca el resultado del cliente o la captación? |
-| 2 · Recortar sesiones | más gente por encuentro del Club, o mentoría más corta, cuando se llena → subir precio o abrir cupo; **no degradar la entrega** |
+| 2 · Recortar sesiones | más gente por encuentro de la membresía, o mentoría más corta, cuando se llena → subir precio o abrir cupo; **no degradar la entrega** |
 | 4 · Reembolsos DFY | implementar "por" el cliente sin que él asuma cobro y compromiso → Done-With-You y cobro por adelantado |
-| 5 · Bajar el precio | bajar los **USD 127/mes** porque apareció alguien más barato → el churn no se mueve, el margen sí. **Es el caso citable** |
+| 5 · Bajar el precio | bajar el precio de la membresía porque apareció alguien más barato → el churn no se mueve, el margen sí. **Es el caso citable** |
 | 6 y 7 · Foco | membresía + programa + mentoría + canal nuevo a la vez, o producto nuevo en vez de arreglar retención → 1-1-1 hasta el techo del vehículo actual (→ `19`) |
 | 8 · Prestige Meals | entrar a una línea de margen bajo "porque ya tengo la audiencia" → márgenes estructurales de la industria, antes de entrar |
 | 9 · Promoción interna | ascender al colaborador más fiel a coordinar el equipo → auditar carga real antes de sumar gente; capacidad ≠ lealtad |
 | 10 y 11 · Terceros | tercerizar el bot o la plataforma sin nadie técnico adentro; proveedor clave sin referencias → ¿quién audita lo entregado? referencias de escala idéntica |
 | 12 · Contenido masivo | contenido de vistas en vez de contenido para el ICP que compra → ¿subieron las aplicaciones, o solo las vistas? |
-| 13 · Costo del cambio | rehacer el onboarding, el guion o la estructura del Club cada mes → exigir ≥20% de mejora neta para justificar el cambio |
+| 13 · Costo del cambio | rehacer el onboarding, el guion o la estructura de la membresía cada mes → exigir ≥20% de mejora neta para justificar el cambio |
 
 ---
 

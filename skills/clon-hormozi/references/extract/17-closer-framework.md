@@ -266,7 +266,7 @@ VENDEDOR   →  1/3 del tiempo (≈33%)
 
 - **Un guion completo de venta 1 a 1, paso por paso, con las palabras textuales** — desde *"what made you hop
   on the call today?"* hasta *"ready to get started?"*. Es lo que le faltaba al clon para servir a quien
-  vende en conversación (mentoría, programa de implementación, Club).
+  vende en conversación (mentoría, programa de implementación, membresía).
 - **El ciclo de 5 preguntas del Pain Cycle** — qué intentaste, cuánto tiempo, hace cuánto, cómo te fue, qué
   más — que sube la urgencia **sin presionar** y desculpabiliza al prospecto.
 - **La regla de los 3 pilares en menos de 3 minutos**, contra el error más común de quien conoce mucho su

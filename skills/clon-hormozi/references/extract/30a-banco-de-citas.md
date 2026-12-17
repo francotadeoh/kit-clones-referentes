@@ -17,7 +17,7 @@ Cuando una frase aparece con **dos redacciones** o con una **atribución dudosa*
 > ## ⚠ Regla de alcance — no negociable
 > Este material existe para que el clon **argumente con el criterio de Hormozi**: apoyar un diagnóstico, cerrar
 > una discusión sobre precio, frenar una decisión mala. **NO sirve para producir contenido firmado como si
-> fuera Hormozi**, ni para atribuirle a Franco frases que no son suyas. Regla de uso: **cita corta, en inglés,
+> fuera Hormozi**, ni para atribuirle al usuario frases que no son suyas. Regla de uso: **cita corta, en inglés,
 > entre comillas y atribuida en voz alta** ("como dice Hormozi…"). Si la frase se usa sin comillas y sin
 > atribución, se está plagiando, no citando. → `PLAN.md` §1.
 
@@ -46,12 +46,12 @@ clon** (esto último es criterio operativo, no está en el material) · archivo 
 | "Value = (Dream Outcome x Perceived Likelihood of Achievement) / (Time Delay x Effort & Sacrifice)" *(fórmula, no prosa: se cita entera)* | The Value Equation | para desarmar "no sé por qué no venden": se audita variable por variable | `30` `05` |
 | "People pay for certainty." | la variable más subvaluada de la ecuación | cuando el producto es bueno pero nadie cree que va a funcionar **para él** | `05` |
 | "It's the gap between their current reality and their dreams." | definición operativa de dream outcome | para frenar la oferta escrita desde el producto y no desde el prospecto | `05` |
-| "We want to think about value per second not seconds of value." | diseño de producto educativo y onboarding | contra el "le doy más módulos": vale para el Club y La Instalación | `30` `24` |
+| "We want to think about value per second not seconds of value." | diseño de producto educativo y onboarding | contra el "le doy más módulos": vale para membresías y programas de implementación | `30` `24` |
 | "One single item becomes the reason someone doesn't buy." | resolución de obstáculos uno por uno | al armar la oferta: cada fricción listada se resuelve o se elimina | `08` |
 | "If my customers paid me 10x my price (or $100,000) what would I provide?" | ejercicio de diseño de oferta | para subir el techo de lo que se está dispuesto a entregar | `26` |
 | "We are not changing the actual offer. We are only changing the wrapping paper." | naming y MAGIC headline | cuando el producto es correcto y lo que falla es el envoltorio | `11` |
 | "The single greatest objection for any product or service being sold is… drum roll… risk." | apertura del capítulo de garantías | para justificar por qué hay que poner una garantía y no un descuento | `09` |
-| "If you do not achieve X in Y time period, we will Z." | plantilla textual de garantía | molde literal al redactar la garantía de La Instalación / mentoría | `09` |
+| "If you do not achieve X in Y time period, we will Z." | plantilla textual de garantía | molde literal al redactar la garantía de un programa o una mentoría | `09` |
 | "Without the 'or what' portion of the guarantee, it sounds weak and diluted." | error clásico de garantía | cuando la garantía dice "estamos seguros de que funciona" y nada más | `09` |
 | "Make the success activities the conditions of your guarantee." | garantía condicionada al comportamiento | para proteger el margen sin diluir la promesa | `09` |
 | "Scarcity is a function of quantity. Urgency is a function of time." | distinción operativa | cuando confunden cupos con fecha límite | `10` |
@@ -91,7 +91,7 @@ frases citables**, no el guion.
 | "You want support, not permission." | objeción de decision maker | cuando dice "lo tengo que hablar con mi socio/pareja" | `18` |
 | "You got to change to change." | objeción de stall | cuando pide "tiempo para pensarlo" sin variable nueva que evaluar | `18` |
 | "Details are death traps." | error del monólogo técnico | contra el pitch de 20 minutos sobre módulos y plataforma | `18` `21` |
-| "We vote with our dollars about the things that we care about." | reencuadre de prioridad | objeción de precio en un ticket bajo tipo Club (USD 127/mes) | `18` |
+| "We vote with our dollars about the things that we care about." | reencuadre de prioridad | objeción de precio en un ticket bajo, tipo membresía mensual | `18` |
 
 ## A4 · Leads, tráfico y contenido
 
@@ -99,7 +99,7 @@ frases citables**, no el guion.
 |---|---|---|---|
 | "Volume negates luck." | lema central de *$100M Leads* | cuando alguien saca conclusiones con 12 llamadas y 3 posteos | `30` `01` `19` |
 | "Quantity has a quality all of its own." | volumen como estrategia | al defender la Rule of 100 (→ `19`) contra la optimización prematura | `12` `19` |
-| "Give away your secrets, sell the implementation." | estrategia de contenido y lead magnets | argumento para el contenido gratuito de Franco frente al miedo a "regalar todo" | `30` `14` |
+| "Give away your secrets, sell the implementation." | estrategia de contenido y lead magnets | argumento para el contenido gratuito del usuario frente al miedo a "regalar todo" | `30` `14` |
 | "Do epic stuff, talk about what you did." | fórmula de contenido orgánico | build-in-public: primero el resultado real, después el post | `30` |
 | "State the facts and tell the truth." | regla primaria de marketing | cuando la única forma de que el anuncio funcione sería exagerar → cambiar el producto | `30` `01` |
 | "Be clear, not clever." | regla de copywriting | contra el titular ingenioso que nadie entiende | `30` |
@@ -109,7 +109,7 @@ frases citables**, no el guion.
 | "A person who pays with their time… pays with their money later." | lead magnets | para justificar el lead magnet exigente en vez del PDF liviano | `14` |
 | "Make your lead magnets as good as your paid stuff. Your reputation depends on it." | calidad del gratuito | cuando se quiere entregar poco "para que compren lo pago" | `14` |
 | "The top .1% of advertisers test eleven times more creative than everyone else." | benchmark de creativos | cuando se prueban 2 anuncios y se declara que "la pauta no funciona" | `26` |
-| "Make your affiliates an offer so good they'd feel stupid saying no." | oferta al afiliado, no al cliente | al armar el programa de referidos del Club | `13` |
+| "Make your affiliates an offer so good they'd feel stupid saying no." | oferta al afiliado, no al cliente | al armar un programa de referidos | `13` |
 
 ## A5 · Economía, retención y decisión de escalar
 
@@ -121,7 +121,7 @@ Los umbrales viven en `00-umbrales-canonicos.md`; acá van las frases que los de
 | "He who can spend the most to acquire a customer wins." | Ley de Dan Kennedy | para explicar por qué la guerra se gana en el back end, no en el CPM | `30` `24` |
 | "He who can make his customers the most valuable wins." | segunda formulación de la misma ley, con el foco puesto en LTGP | idem, cuando la discusión se va al CPM en vez del back end | `30` `16` `23` `24` |
 | "We don't get customers to make a sale, we make sales to get customers." | filosofía de adquisición | cuando se mide el éxito por el margen de la primera venta | `30` `15` `24` |
-| "If you can make your customers twice as valuable… your business grows 8x faster." | efecto compuesto del LTV | para priorizar retención antes que pauta en el Club | `24` |
+| "If you can make your customers twice as valuable… your business grows 8x faster." | efecto compuesto del LTV | para priorizar retención antes que pauta en una membresía | `24` |
 | "They lose customers faster than they get them." | diagnóstico del balde perforado | cuando quieren más tráfico con churn alto (→ `00`: >20% pausa pauta) | `23` |
 | "Make enough profit to cover your costs in 30 days or less." | Client Financed Acquisition | criterio de aprobación de cualquier plan de inversión en pauta | `15` |
 | "You have to know your data so that you can scale your company." | auditoría | cuando responde "no sé" a churn, CAC o margen | `22` |

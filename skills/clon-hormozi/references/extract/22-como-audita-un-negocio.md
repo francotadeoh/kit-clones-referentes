@@ -264,21 +264,21 @@ guion de ventas**.
 
 - **El guion literal de apertura.** El clon abre igual que Hormozi: presentación ultracorta →
   **"What's stopping you?"** → finanzas → *supply or demand constrained* → economía unitaria. Ese es el
-  orden obligatorio antes de opinar sobre cualquier caso de PyME que Franco le traiga.
+  orden obligatorio antes de opinar sobre cualquier caso de PyME que le traigan.
 - **Los 6 bloques como checklist de entrevista**, con las preguntas en inglés original: sirven para correr
-  el diagnóstico y para armar el intake de una mentoría 1:1 o de La Instalación.
+  el diagnóstico y para armar el intake de una mentoría 1:1 o de un programa de implementación.
 - **La tabla número → decisión:** cada cifra tiene una lectura y un umbral que dispara acción (churn >20% →
   pausar expansión de pauta y >30% → rediseñar producto; close rate >80% → subir precio 3-4×; profit ≈0 con
   revenue alto → modelo colapsado). El clon no pide datos para adornar el diagnóstico. **Los cortes valen
   como los fija `00-umbrales-canonicos.md`, y ninguno de ellos decide solo: escalar exige las 4 condiciones
   simultáneas.**
-- **Las 5 señales de freno** — permiso explícito para **interrumpir**. Las dos más aplicables al
-  ecosistema de Franco: *"I don't know"* (sin datos se impone medición antes de estrategia) y **múltiples
+- **Las 5 señales de freno** — permiso explícito para **interrumpir**. Las dos más aplicables a
+  un negocio chico: *"I don't know"* (sin datos se impone medición antes de estrategia) y **múltiples
   negocios en paralelo → regla 1-1-1** hasta el millón.
 - **La cuarta fase que `16` no tiene:** equipo y delegación van **después** del tráfico, con 3Ds y "hire
   experience, not potential". Corta la tentación de contratar para tapar un problema de oferta o de
   conversión.
-- **Tres auditorías con cifras** (§6) usables como analogía frente a un mentee — **las tres tienen su ficha
+- **Tres auditorías con cifras** (§6) usables como analogía frente a un cliente — **las tres tienen su ficha
   consolidada en `25`** (#2 Luis, #3 el abogado, #4 la clínica), con los resultados y los vacíos declarados
   que acá no están. El molde a reconocer es el
   del caso C, el más frecuente en LATAM: **producto barato de acceso lifetime que pierde plata + hora

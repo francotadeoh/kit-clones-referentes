@@ -60,8 +60,8 @@ Escala de decisión completa → `00` §1 y `16`.
 ⚠ **Toda esta tabla es benchmark, no umbral de decisión.** En particular el **18-20% de Skool**: es el
 promedio de una **plataforma de comunidades de creadores en EE. UU.**, no un corte que dispare una acción, y
 no hay benchmark de categoría para retención de producto de ticket bajo (→ `00` §6). El **churn de Shopify**
-(60% de renovación anual / 40% de churn en el año 1) es el mismo dato que sostiene la tensión con el ICP de
-Franco en `07`; **ButcherBox y Planet Fitness** tienen su ficha de caso en `25` #11 y §5 (sin CAC, sin LTV,
+(60% de renovación anual / 40% de churn en el año 1) es el mismo dato que sostiene la tensión con el negocio
+chico de LATAM en `07`; **ButcherBox y Planet Fitness** tienen su ficha de caso en `25` #11 y §5 (sin CAC, sin LTV,
 sin margen: solo tamaño, churn y precio).
 
 ---
@@ -285,7 +285,7 @@ retención óptima. Óptica de nicho → `01`, `07`.
 - **El árbol síntoma → causa → primer movimiento**, que traduce lo que dice quien se va (*"es mucho"*, *"no
   llego"*) en la palanca correcta: casi siempre **eliminar**, no agregar.
 - **El protocolo de 24-48 h y el Activation Point con victorias definidas** (USD 2.000 de venta, 5 libras, 5
-  clientes): el molde medible para el onboarding del Club y de La Instalación.
+  clientes): el molde medible para el onboarding de una membresía o de un programa.
 - **Los 10 mecanismos como menú de intervención**, con su número cada uno: exit interview que salva 1/3 ·
   contacto escalado 1-2-3 · Dunbar 150 con veto al bot visible · desbloqueables Mes 3/8/15 · matchmaking 5×.
 - **El sistema de reactivación con su ROI** (200 videos → 20% → ≈USD 1,9 M en un día), las *quarterly cleanups*

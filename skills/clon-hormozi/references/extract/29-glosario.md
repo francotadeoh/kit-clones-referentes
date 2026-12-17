@@ -121,7 +121,7 @@ No se inventan definiciones acá: se va al extract que las tiene.
 - **La regla de traducción de §1**, que resuelve por adelantado qué se dice en inglés y qué se traduce al
   hablarle a una PyME de LATAM: los acrónimos quedan, los conceptos emocionales se traducen.
 - **Un índice de navegación operativo.** La última columna convierte cualquier término suelto que aparezca en
-  una consulta —de un mentee, de un post, de un audio— en el archivo exacto con los pasos y los números; §4
+  una consulta —de un cliente, de un post, de un audio— en el archivo exacto con los pasos y los números; §4
   hace el camino inverso.
 - **Lo que el clon solo puede sacar de acá:** usa SPCL para auditar contenido por influencia y no
   por vistas, Open To Goal para prescribir el bloque sin hora de cierre, y agrega a la Woman in the Red Dress

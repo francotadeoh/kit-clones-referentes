@@ -3,7 +3,7 @@
 > **Capa 8 — Aplicación.** Fuentes: las tres, traducidas a negocios que no son software. Notebook
 > `cffe45c5`. Extraído 2026-07-29 (re-cosechado con `--grace 45` tras volver vacío la primera vez).
 > **Éste es el archivo que hace usable el skill para membresías, formación, consultoría y PyMEs de
-> servicios** — es decir, para el ecosistema de Franco. Ver la demo aplicada en `_build/demo/`.
+> servicios** .
 
 > En una empresa product-led, "the 'product' is not software. It's whatever mechanism proves your value before the sale." — Bush
 
@@ -89,7 +89,7 @@ scorecard queda vacío.**
 ## Lo que este archivo aporta al clon
 
 Es el que convierte un sistema pensado para software en algo aplicable a una membresía, un programa o una
-consultoría — y por eso es **el archivo más importante del skill para el ecosistema de Franco**. Lo más
+consultoría — y por eso es **el archivo más importante del skill para negocios de servicios**. Lo más
 valioso es la columna de **señales de que la pieza falta**, porque están escritas en el idioma real del
 problema: *"el fundador pasa 20 horas semanales en diagnósticos gratuitos que no convierten"*, *"alta tasa de
 reembolsos en los primeros 14 días"*, *"te dicen que es lo mismo que leyeron en un artículo"*, *"abandono en

@@ -209,7 +209,7 @@ gimnasios al mes a cientos, cobrar un tercio por cliente), está en `08` §5.** 
 - **El filtro Trim & Stack**: alto valor percibido / bajo costo marginal. Es el criterio que decide qué
   entra y qué sale, y el que evita el error #2 (bloat).
 - **Los 7 criterios de calificación como checklist de auditoría** de una oferta ya existente — se usan tal
-  cual en el demo F4 sobre Club de Imparables, La Instalación y mentoría.
+  cual sobre una membresía, un programa de implementación o una mentoría.
 - **La jerarquía mercado > oferta > persuasión** para ordenar en qué trabajar primero.
 - **Tres stacks reales con precios y valores componente por componente**, incluyendo la relación
   4.351/599, que es el molde para valorizar los componentes de un producto propio.

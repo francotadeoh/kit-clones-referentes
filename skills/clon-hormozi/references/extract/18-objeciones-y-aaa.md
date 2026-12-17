@@ -250,7 +250,7 @@ mecanismos para salir de la llamada **sin confrontar el miedo a decidir**.
   Con las **3 creencias necesarias** como mapa de qué está fallando: el vehículo, él mismo, o vos.
 - **Los 5 "nunca"**, en especial **"details are death traps"**: por qué responder una pregunta técnica de
   frente pierde la venta, y qué hacer en su lugar.
-- **Cinco diálogos completos, palabra por palabra**, listos para adaptar al español rioplatense en `33` —
+- **Cinco diálogos completos, palabra por palabra**, listos para adaptar al español del usuario —
   incluidos los dos más potentes: el de la pareja (permiso vs. apoyo) y el de *"no hace falta tiempo para
   decidir, hace falta información"*.
 - **El cierre best-case/worst-case completo**, que combina garantía y urgencia sin presionar — en su

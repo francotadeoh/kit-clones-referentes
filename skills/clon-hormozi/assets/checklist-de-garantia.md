@@ -2,8 +2,8 @@
 
 **Cuándo se usa:** para elegir qué garantía admite una oferta, antes de redactarla — el paso 9 de armar una
 oferta, o cuando una garantía existente está fallando.
-**La produce:** el subcomando `armar-o-auditar-oferta` (carga `09` completo; si el caso es el ecosistema de
-Franco, cruzar con `32` §2.2 / §3.3 o `33` §2.5 para el molde ya traducido).
+**La produce:** el subcomando `armar-o-auditar-oferta` (carga `09` completo y lo traduce al producto real
+del usuario).
 
 ---
 
@@ -30,7 +30,7 @@ todo tiempo del fundador que no se recupera** — una garantía incondicional de
 **muy peligrosa**: si se ejecuta, se pierde la plata cobrada **y además** se absorbe el costo de entrega ya
 incurrido. Esto es especialmente crítico en:
 
-- **Servicios de implementación (tipo La Instalación):** el "costo directo" no es solo materiales, es el
+- **Servicios de implementación (tipo programa de implementación):** el "costo directo" no es solo materiales, es el
   tiempo del fundador ya invertido. Va **garantía condicional de servicio**, nunca incondicional de 30 días.
 - **Mentoría 1:1 de alto contacto:** el caso más extremo — el tiempo, a diferencia de la plata, no se
   recupera. Una incondicional acá regala horas que no vuelven. Solo la condicional de servicio, con
@@ -67,9 +67,9 @@ gratis.
 `[ ]` **First Outcome Guarantee** — la empresa paga los costos operativos del cliente hasta el primer
 resultado.
 
-> Redacción tipo (molde La Instalación, `32` §3.3): *"Si cumplís [las N condiciones de acción verificables]
+> Redacción tipo (molde programa de implementación): *"Si cumplís [las N condiciones de acción verificables]
 > y el sistema no funciona en [plazo], seguimos trabajando con vos sin cobro adicional hasta lograrlo."*
-> Redacción tipo (molde mentoría 1:1, `33` §2.5): *"Si asistís a todas las sesiones, completás las tareas
+> Redacción tipo (molde mentoría 1:1): *"Si asistís a todas las sesiones, completás las tareas
 > de implementación acordadas y me das acceso a lo que necesito para revisar tu avance, y en [plazo] no
 > llegaste a [meta], seguimos trabajando juntos sin costo adicional hasta que la alcancés."*
 

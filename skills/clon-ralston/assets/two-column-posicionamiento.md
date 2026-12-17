@@ -3,7 +3,7 @@
 **Cuándo se usa:** para definir la Contrarian Belief (la palanca de mayor peso, ~80% del retorno de las 3
 Levers of Brand Positioning) o auditar por qué una marca se siente genérica/intercambiable.
 **La produce:** el subcomando `construir-posicionamiento` (carga `04` Brand Journey + `05` 3 Levers/Two
-Column; si es el caso de Franco, `25`).
+Column).
 
 ---
 

@@ -40,7 +40,7 @@ about."*
 `00-umbrales-canonicos.md` §3), nunca derivando un promedio semanal (⚠7 de `26`).
 
 **Traducción.** El Proof no es el patrimonio de Hormozi: es **el número propio más chico que sea verificable y
-del mismo problema**. Un caso del Club con nombre y delta sirve más que una credencial. El Promise se escribe
+del mismo problema**. Un caso propio con nombre y delta sirve más que una credencial. El Promise se escribe
 en horas o pesos ahorrados.
 
 ---
